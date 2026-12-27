@@ -4,7 +4,7 @@
 
 <br/>
 
-<img align="left" width="420" alt="AshameTheDestroyer (ASCII portrait)" src="assets/ascii-portrait.svg" />
+<img align="left" width="400" alt="AshameTheDestroyer (ASCII Light)" src="https://github.com/user-attachments/assets/b3466c10-c541-4d7e-a787-e2219e1f25e3" />
 
 ### 👋 Hi, I'm Hashem Wannous
 
