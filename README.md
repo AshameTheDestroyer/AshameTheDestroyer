@@ -4,7 +4,7 @@
 
 <br/>
 
-<img align="left" width="400" alt="AshameTheDestroyer (ASCII Light)" src="https://github.com/user-attachments/assets/b3466c10-c541-4d7e-a787-e2219e1f25e3" />
+<img align="left" width="420" alt="AshameTheDestroyer (ASCII portrait)" src="assets/ascii-portrait.svg" />
 
 ### 👋 Hi, I'm Hashem Wannous
 
@@ -117,26 +117,6 @@ I care about clean, intuitive interfaces and software that is genuinely enjoyabl
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://moad.gov.sy/"><img src="assets/projects/ministry.webp" width="100%" alt="Ministry of Administrative Development website" /></a>
-      <h3>Ministry of Administrative Development</h3>
-      The ministry's official website, with a private CMS dashboard and the form builder behind its recruitment portal.
-      <br/><br/>
-      <code>Next.js</code> <code>Material-UI</code> <code>Zod</code>
-      <br/><br/>
-      <a href="https://moad.gov.sy/"><b>Visit site ↗</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://bunat.moad.gov.sy/"><img src="assets/projects/bunat.webp" width="100%" alt="Bunat volunteering platform" /></a>
-      <h3>Bunat</h3>
-      Syria's official volunteering platform, connecting volunteers with government and institutional opportunities.
-      <br/><br/>
-      <code>Next.js</code> <code>Material-UI</code> <code>Zod</code> <code>PWA</code>
-      <br/><br/>
-      <a href="https://bunat.moad.gov.sy/"><b>Visit site ↗</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/AshameTheDestroyer/Engineers-Mathematical-Guide"><img src="assets/projects/mathware.webp" width="100%" alt="Mathware, the Engineers' Mathematical Guide" /></a>
       <h3>Mathware</h3>
       A graduation project that helps engineering students master core mathematics, with an AI assistant and structured learning paths.
@@ -155,39 +135,44 @@ I care about clean, intuitive interfaces and software that is genuinely enjoyabl
       <a href="https://github.com/AshameTheDestroyer/Skill-Sight"><b>View code</b></a>
     </td>
   </tr>
-</table>
-
-### 🎮 And a few more
-
-<table>
   <tr>
-    <td width="25%" valign="top">
-      <a href="https://github.com/AshameTheDestroyer/Solitaire"><img src="assets/projects/solitaire.webp" width="100%" alt="Solitaire game" /></a>
-      <br/><b>Solitaire</b><br/>
-      <sub>A complete Solitaire game, later ported to the desktop with Electron.js.</sub>
-      <br/>
-      <a href="https://github.com/AshameTheDestroyer/Solitaire">Code</a> · <a href="https://ashamethedestroyer.github.io/Solitaire/">Play ↗</a>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/AshameTheDestroyer/Chess"><img src="assets/projects/chess.webp" width="100%" alt="Chess game" /></a>
-      <br/><b>Chess</b><br/>
-      <sub>A fully playable Chess game with custom themes, rule toggles and move hints.</sub>
-      <br/>
-      <a href="https://github.com/AshameTheDestroyer/Chess">Code</a>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/AshameTheDestroyer/Sudoku"><img src="assets/projects/sudoku.webp" width="100%" alt="Sudoku game" /></a>
-      <br/><b>Sudoku</b><br/>
-      <sub>Puzzle generation, hints and a backtracking solver, in plain JavaScript.</sub>
-      <br/>
-      <a href="https://github.com/AshameTheDestroyer/Sudoku">Code</a>
-    </td>
-    <td width="25%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AshameTheDestroyer/Wellness-Vet-Clinic"><img src="assets/projects/wellness.webp" width="100%" alt="Wellness Vet Clinic website" /></a>
-      <br/><b>Wellness Vet Clinic</b><br/>
-      <sub>Core modules of a veterinary clinic website, including appointment scheduling.</sub>
-      <br/>
-      <a href="https://github.com/AshameTheDestroyer/Wellness-Vet-Clinic">Code</a> · <a href="https://wellness-vet-clinic.vercel.app/">Visit ↗</a>
+      <h3>Wellness Vet Clinic</h3>
+      Core modules of a veterinary clinic management website, including appointment scheduling.
+      <br/><br/>
+      <code>React.js</code> <code>TypeScript</code> <code>SASS/SCSS</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Wellness-Vet-Clinic"><b>View code</b></a> · <a href="https://wellness-vet-clinic.vercel.app/"><b>Visit site ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Solitaire"><img src="assets/projects/solitaire.webp" width="100%" alt="Solitaire game" /></a>
+      <h3>Solitaire</h3>
+      A complete Solitaire game, later ported from the web to the desktop with Electron.js.
+      <br/><br/>
+      <code>React.js</code> <code>TypeScript</code> <code>SCSS</code> <code>Electron.js</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Solitaire"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Solitaire/"><b>Visit site ↗</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Chess"><img src="assets/projects/chess.webp" width="100%" alt="Chess game" /></a>
+      <h3>Chess</h3>
+      A fully playable Chess game with custom themes, rule toggles and move hints.
+      <br/><br/>
+      <code>React.js</code> <code>TypeScript</code> <code>Redux Toolkit</code> <code>SCSS</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Chess"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Chess/"><b>Visit site ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Sudoku"><img src="assets/projects/sudoku.webp" width="100%" alt="Sudoku game" /></a>
+      <h3>Sudoku</h3>
+      A Sudoku game with puzzle generation, hints and a backtracking solver, in plain JavaScript.
+      <br/><br/>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Sudoku"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Sudoku/"><b>Visit site ↗</b></a>
     </td>
   </tr>
 </table>
