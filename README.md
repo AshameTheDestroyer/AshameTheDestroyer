@@ -1,14 +1,20 @@
-# Hi, I'm Hashem Wannous 👋
+<a href="https://hashem-wannous.sy/">
+  <img src="assets/banner.svg" width="100%" alt="Hashem Wannous, Software Engineer and Full-Stack Developer. Open my portfolio at hashem-wannous.sy" />
+</a>
 
-### Software Engineer · Full-Stack Developer · AI/ML Engineer
+<br/>
 
-<img align="left" width="500" alt="AshameTheDestroyer (ASCII Light)" src="https://github.com/user-attachments/assets/b3466c10-c541-4d7e-a787-e2219e1f25e3" />
+<img align="left" width="400" alt="AshameTheDestroyer (ASCII Light)" src="https://github.com/user-attachments/assets/b3466c10-c541-4d7e-a787-e2219e1f25e3" />
 
 ### 👋 Hi, I'm Hashem Wannous
-I'm a software engineer focused on building **modern web applications, intelligent systems, and developer tools**.
-My core expertise is in **full-stack web development**, with a strong focus on **React, Next.js, TypeScript, and scalable frontend architecture**.
-I'm also specializing in **Artificial Intelligence and Machine Learning**, with particular interest in **LLMs, RAG systems, AI-powered applications, and intelligent developer tools**.
-I'm constantly learning, building, and experimenting with new technologies **to carve my name in tech.**
+
+A **Software Engineer and Full-Stack Developer** from Damascus, Syria, with **3+ years** of building scalable, responsive web applications with the **MERN stack, React, Next.js and TypeScript**.
+
+I care about clean, intuitive interfaces and software that is genuinely enjoyable to use, and I keep learning, building and experimenting **to carve my name in tech.**
+
+- 🏛️ Software Engineer Team Lead at the **Syrian Ministry of Administrative Development**
+- 🎓 Computer Science graduate of **Damascus University**, now studying IT Engineering at **SVU**
+- 🗣️ Arabic · English (C2) · German (B1)
 
 <br clear="left"/>
 
@@ -16,192 +22,193 @@ I'm constantly learning, building, and experimenting with new technologies **to 
 
 ## 🧠 Core Expertise
 
-### Frontend
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="assets/skills/javascript.webp" width="40" alt="JavaScript" title="JavaScript" />
+      <img src="assets/skills/typescript.webp" width="40" alt="TypeScript" title="TypeScript" />
+      <img src="assets/skills/python.webp" width="40" alt="Python" title="Python" />
+      <img src="assets/skills/sql.webp" width="40" alt="SQL" title="SQL" />
+      <img src="assets/skills/html5.webp" width="40" alt="HTML5" title="HTML5" />
+      <img src="assets/skills/css3.webp" width="40" alt="CSS3" title="CSS3" />
+      <img src="assets/skills/c-sharp.webp" width="40" alt="C#" title="C#" />
+      <img src="assets/skills/c-plus-plus.webp" width="40" alt="C++" title="C++" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Front-End</b></td>
+    <td>
+      <img src="assets/skills/react-js.webp" width="40" alt="React.js" title="React.js" />
+      <img src="assets/skills/next-js.webp" width="40" alt="Next.js" title="Next.js" />
+      <img src="assets/skills/material-ui.webp" width="40" alt="Material-UI" title="Material-UI" />
+      <img src="assets/skills/tailwind-css.webp" width="40" alt="Tailwind CSS" title="Tailwind CSS" />
+      <img src="assets/skills/shadcn.webp" width="40" alt="Shadcn" title="Shadcn" />
+      <img src="assets/skills/sass-scss.webp" width="40" alt="SASS/SCSS" title="SASS/SCSS" />
+      <img src="assets/skills/styled-components.webp" width="40" alt="Styled Components" title="Styled Components" />
+      <img src="assets/skills/bootstrap.webp" width="40" alt="Bootstrap" title="Bootstrap" />
+      <img src="assets/skills/react-router.webp" width="40" alt="React Router" title="React Router" />
+      <img src="assets/skills/progressive-web-apps-pwa.webp" width="40" alt="Progressive Web Apps (PWA)" title="Progressive Web Apps (PWA)" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>State &amp; Forms</b></td>
+    <td>
+      <img src="assets/skills/redux-toolkit.webp" width="40" alt="Redux Toolkit" title="Redux Toolkit" />
+      <img src="assets/skills/zustand.webp" width="40" alt="Zustand" title="Zustand" />
+      <img src="assets/skills/react-query.webp" width="40" alt="React Query" title="React Query" />
+      <img src="assets/skills/react-hook-form.webp" width="40" alt="React Hook Form" title="React Hook Form" />
+      <img src="assets/skills/zod.webp" width="40" alt="Zod" title="Zod" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Back-End</b></td>
+    <td>
+      <img src="assets/skills/node-js.webp" width="40" alt="Node.js" title="Node.js" />
+      <img src="assets/skills/express-js.webp" width="40" alt="Express.js" title="Express.js" />
+      <img src="assets/skills/mongodb.webp" width="40" alt="MongoDB" title="MongoDB" />
+      <img src="assets/skills/mongoose-odm.webp" width="40" alt="Mongoose ODM" title="Mongoose ODM" />
+      <img src="assets/skills/restful-apis.webp" width="40" alt="RESTful APIs" title="RESTful APIs" />
+      <img src="assets/skills/json-web-token-jwt.webp" width="40" alt="JSON Web Token (JWT)" title="JSON Web Token (JWT)" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; Tools</b></td>
+    <td>
+      <img src="assets/skills/docker.webp" width="40" alt="Docker" title="Docker" />
+      <img src="assets/skills/microsoft-azure.webp" width="40" alt="Microsoft Azure" title="Microsoft Azure" />
+      <img src="assets/skills/ci-cd.webp" width="40" alt="CI/CD" title="CI/CD" />
+      <img src="assets/skills/git.webp" width="40" alt="Git" title="Git" />
+      <img src="assets/skills/github.webp" width="40" alt="GitHub" title="GitHub" />
+      <img src="assets/skills/gitlab.webp" width="40" alt="GitLab" title="GitLab" />
+      <img src="assets/skills/bitbucket.webp" width="40" alt="Bitbucket" title="Bitbucket" />
+      <img src="assets/skills/vite.webp" width="40" alt="Vite" title="Vite" />
+      <img src="assets/skills/webpack.webp" width="40" alt="Webpack" title="Webpack" />
+      <img src="assets/skills/jest.webp" width="40" alt="Jest" title="Jest" />
+      <img src="assets/skills/jira.webp" width="40" alt="Jira" title="Jira" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI Engineering</b></td>
+    <td>
+      <img src="assets/skills/langchain.webp" width="40" alt="LangChain" title="LangChain" />
+      <img src="assets/skills/langgraph.webp" width="40" alt="LangGraph" title="LangGraph" />
+      <img src="assets/skills/retrieval-augmented-generation-rag.webp" width="40" alt="Retrieval-Augmented Generation (RAG)" title="Retrieval-Augmented Generation (RAG)" />
+      <img src="assets/skills/chromadb.webp" width="40" alt="ChromaDB" title="ChromaDB" />
+      <img src="assets/skills/faiss.webp" width="40" alt="FAISS" title="FAISS" />
+      <img src="assets/skills/openai-api.webp" width="40" alt="OpenAI API" title="OpenAI API" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Familiar with</b></td>
+    <td>
+      <img src="assets/skills/react-native.webp" width="40" alt="React Native" title="React Native" />
+      <img src="assets/skills/electron-js.webp" width="40" alt="Electron.js" title="Electron.js" />
+    </td>
+  </tr>
+</table>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge\&logo=reactrouter\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge\&logo=sass\&logoColor=white)
-![MUI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge\&logo=zod\&logoColor=white)
-
-I build responsive, component-driven applications with an emphasis on **UX, maintainability, performance, accessibility, and clean architecture**.
-
----
-
-### ⚙️ Backend & Database
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)
-
-I work with **REST APIs, backend services, authentication, databases, data modeling, API integration, and production-oriented application architecture**.
-
----
-
-### 🤖 AI & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)
-
-**Interested in:**
-
-* Large Language Models and Generative AI
-* Retrieval-Augmented Generation
-* AI agents and intelligent applications
-* Vector databases and semantic search
-* Machine Learning and Deep Learning
-* LLM evaluation and observability
-* AI-powered developer tools
-* Applied AI engineering
-
----
-
-### 🛠️ Tools & Developer Ecosystem
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge\&logo=gitlab\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge\&logo=cursor\&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=claude\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
-
----
-
-### 💻 Other Technologies
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge\&logo=unity\&logoColor=white)
+<sub>Hover an icon for its name. The full picture lives on <a href="https://hashem-wannous.sy/">my portfolio</a>.</sub>
 
 ---
 
 ## 🚀 Featured Work
 
 <table>
-<tr>
-<td width="50%">
-
-### 🤖 DevScribe
-
-**AI-powered developer assistant**
-
-An intelligent codebase assistant focused on code analysis, documentation, refactoring assistance, and automated unit test generation.
-
-**Tech**
-
-`Python` `RAG` `LangChain` `LangSmith` `RAGAS` `Vector DB`
-
-**[View Project →](https://github.com/AshameTheDestroyer/DevScribe)**
-
-</td>
-
-<td width="50%">
-
-### 📊 SkillSight
-
-**Technical talent evaluation platform**
-
-A platform designed around structured technical assessment and talent evaluation, combining a modern web experience with practical evaluation workflows.
-
-**Tech**
-
-`React` `TypeScript` `REST APIs` `Full-Stack`
-
-**[View Project →](https://github.com/AshameTheDestroyer/Skill-Sight)**
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🧮 Mathware
-
-**Engineering mathematics companion**
-
-A project focused on making mathematical concepts and engineering calculations more accessible through interactive software.
-
-**Tech**
-
-`Web` `Mathematics` `Interactive Tools`
-
-**[View Project →](https://github.com/AshameTheDestroyer/Engineers-Mathematical-Guide)**
-
-</td>
-
-<td width="50%">
-
-### 🌐 More Projects
-
-I'm constantly experimenting with new ideas across **web development, AI, machine learning, developer tooling, and interactive software**.
-
-Explore the rest of my work on GitHub.
-
-**[View All Repositories →](https://github.com/AshameTheDestroyer?tab=repositories)**
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Engineers-Mathematical-Guide"><img src="assets/projects/mathware.webp" width="100%" alt="Mathware, the Engineers' Mathematical Guide" /></a>
+      <h3>Mathware</h3>
+      A graduation project that helps engineering students master core mathematics, with an AI assistant and structured learning paths.
+      <br/><br/>
+      <code>MERN Stack</code> <code>MathJax</code> <code>OpenAI API</code> <code>PWA</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Engineers-Mathematical-Guide"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Engineers-Mathematical-Guide/"><b>Visit site ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Skill-Sight"><img src="assets/projects/skill-sight.webp" width="100%" alt="Skill Sight hiring assessment platform" /></a>
+      <h3>Skill Sight</h3>
+      A hiring platform where HR teams build assessments and an AI service helps score the candidates.
+      <br/><br/>
+      <code>Python</code> <code>FastAPI</code> <code>React.js</code> <code>TypeScript</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Skill-Sight"><b>View code</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Wellness-Vet-Clinic"><img src="assets/projects/wellness.webp" width="100%" alt="Wellness Vet Clinic website" /></a>
+      <h3>Wellness Vet Clinic</h3>
+      Core modules of a veterinary clinic management website, including appointment scheduling.
+      <br/><br/>
+      <code>React.js</code> <code>TypeScript</code> <code>SASS/SCSS</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Wellness-Vet-Clinic"><b>View code</b></a> · <a href="https://wellness-vet-clinic.vercel.app/"><b>Visit site ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Solitaire"><img src="assets/projects/solitaire.webp" width="100%" alt="Solitaire game" /></a>
+      <h3>Solitaire</h3>
+      A complete Solitaire game, later ported from the web to the desktop with Electron.js.
+      <br/><br/>
+      <code>React.js</code> <code>TypeScript</code> <code>SCSS</code> <code>Electron.js</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Solitaire"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Solitaire/"><b>Visit site ↗</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Chess"><img src="assets/projects/chess.webp" width="100%" alt="Chess game" /></a>
+      <h3>Chess</h3>
+      A fully playable Chess game with custom themes, rule toggles and move hints.
+      <br/><br/>
+      <code>React.js</code> <code>TypeScript</code> <code>Redux Toolkit</code> <code>SCSS</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Chess"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Chess/"><b>Visit site ↗</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AshameTheDestroyer/Sudoku"><img src="assets/projects/sudoku.webp" width="100%" alt="Sudoku game" /></a>
+      <h3>Sudoku</h3>
+      A Sudoku game with puzzle generation, hints and a backtracking solver, in plain JavaScript.
+      <br/><br/>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <br/><br/>
+      <a href="https://github.com/AshameTheDestroyer/Sudoku"><b>View code</b></a> · <a href="https://ashamethedestroyer.github.io/Sudoku/"><b>Visit site ↗</b></a>
+    </td>
+  </tr>
 </table>
 
----
-
-## 🎓 Currently
-
-I'm pursuing my degree in **Information Technology**, while specializing in **Artificial Intelligence and Machine Learning**.
-
-I'm particularly interested in the intersection of:
-
-**Software Engineering × AI/ML × Developer Tools × Product Development**
+<sub>Explore the rest of my work in <a href="https://github.com/AshameTheDestroyer?tab=repositories">my repositories →</a></sub>
 
 ---
 
-## 📈 What I'm Building Toward
+## 📈 GitHub Stats
 
-My goal is to become an engineer capable of working across the entire lifecycle of intelligent software:
-
-**Idea → Architecture → Product → AI → Deployment**
-
-I want to build software that is not only technically capable, but also **useful, intuitive, and genuinely enjoyable to use.**
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/ashamethedestroyer/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/AshameTheDestroyer">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://t.me/ashamethedestroyer">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
+<p align="center">
+  <img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AshameTheDestroyer&background=061413&border=1d3f3b&stroke=1d3f3b&ring=d3a853&fire=d3a853&currStreakNum=f3e8d2&sideNums=f3e8d2&currStreakLabel=d3a853&sideLabels=b7b29c&dates=8f9a8c&border_radius=16" />
+  <img width="49%" alt="Commits and pull request stats" src="https://github-stats-extended.vercel.app/api?username=AshameTheDestroyer&custom_title=Commits%20%26%20Pull%20Requests&show=prs_merged,prs_merged_percentage&hide=stars,issues&hide_rank=true&show_icons=true&card_width=495&bg_color=061413&title_color=d3a853&text_color=f3e8d2&icon_color=4db7a0&border_color=1d3f3b&border_radius=16" />
 </p>
 
 ---
 
-> **To carve my name in tech.**
+## 📫 Contact Me
+
+<p>
+  <a href="mailto:hashem.wannous@gmail.com"><img src="assets/contact/email.svg" height="40" alt="Email hashem.wannous@gmail.com" /></a>
+  <a href="https://wa.me/963947233978"><img src="assets/contact/whatsapp.svg" height="40" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/ashamethedestroyer/"><img src="assets/contact/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="https://github.com/AshameTheDestroyer"><img src="assets/contact/github.svg" height="40" alt="GitHub" /></a>
+  <a href="https://hashem-wannous.sy/artifacts/hashem-wannous-resume.pdf"><img src="assets/contact/resume.svg" height="40" alt="Resume (PDF)" /></a>
+  <a href="https://www.google.com/maps/place/Damascus,+Syria/"><img src="assets/contact/location.svg" height="40" alt="Damascus, Syria" /></a>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://hashem-wannous.sy/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/carve-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/carve-light.svg" />
+      <img src="assets/carve-light.svg" width="520" alt="To carve my name in tech." />
+    </picture>
+  </a>
+</p>
